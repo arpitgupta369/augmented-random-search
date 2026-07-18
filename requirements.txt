@@ -1,0 +1,4 @@
+numpy>=1.24
+# matplotlib is OPTIONAL - only needed for the --plot PNG learning curve.
+# The ASCII learning curve works without it.
+# matplotlib>=3.6
